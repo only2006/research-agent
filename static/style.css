@@ -1,0 +1,51 @@
+* { box-sizing:border-box }
+body { margin:0; color:#202927; font:15px/1.7 "Microsoft YaHei",sans-serif; background:#fff }
+header, strong, h2, button, footer, .modes { display:flex; align-items:center; gap:10px }
+header, footer { justify-content:space-between }
+header { height:70px; border-bottom:1px solid #e4e8e6; padding:0 5% }
+strong { font-size:18px }
+i, #send { background:#086654; border-radius:8px; display:grid; place-items:center; width:36px; height:36px }
+img { width:18px; opacity:.65 }
+i img, #send img { width:21px; filter:invert(1); opacity:1 }
+#health, #stats, #steps, small { color:#66736f; font-size:13px }
+#health.ready { color:#077362 }
+main { display:grid; grid-template-columns:245px minmax(0,1fr); max-width:1240px; margin:auto }
+aside { border-right:1px solid #e4e8e6; min-height:calc(100vh - 70px); padding:42px 24px }
+h2 { font-size:15px; margin:0 0 16px }
+small { margin-left:auto; font-weight:400 }
+button, label, summary { cursor:pointer }
+button, textarea { color:inherit; font:inherit; border:none; background:none }
+button { text-align:left; padding:10px 0; width:100% }
+button:hover, summary:hover { color:#086654 }
+nav button { font-size:14px; color:#525d59 }
+section { padding:66px 7%; width:100%; max-width:920px; margin:auto; align-self:start; margin-top:0 }
+h1 { font-size:29px; margin:0 0 20px }
+form { border:1px solid #bdcdc8; border-radius:8px; padding:16px; box-shadow:0 3px 14px #1647370a }
+form:focus-within { border-color:#087762 }
+textarea { width:100%; resize:vertical; outline:none; min-height:78px; font-size:16px }
+.modes { background:#f2f5f4; padding:3px; border-radius:6px; gap:2px }
+label { font-size:13px; color:#53625e; padding:4px 11px; position:relative }
+label:has(:checked) { color:#086654; background:white; box-shadow:0 1px 4px #1d3c3220; border-radius:4px; font-weight:bold }
+input { position:absolute; opacity:0 }
+label:focus-within { outline:2px solid #338674 }
+#send { padding:0 }
+#send:hover { background:#044b3d }
+#examples, article { margin-top:40px }
+#examples button, details { padding:14px 0; border-bottom:1px solid #e8ecea; justify-content:space-between }
+#examples button:after { content:url(arrow-up-right.svg); flex:none; opacity:.45; height:24px }
+#steps { border-left:2px solid #acd4c9; padding-left:14px; white-space:pre-line }
+#answer { line-height:2; font-size:16px; white-space:pre-wrap }
+article { overflow-wrap:anywhere }
+summary { font-size:14px }
+details p { color:#58635f }
+dialog { width:min(540px,94%); border:0; padding:28px; border-radius:8px; color:inherit }
+dialog::backdrop { background:#13262150 }
+dialog button { float:right; width:auto; padding:0 }
+@media(max-width:760px){
+  main { display:flex; flex-direction:column-reverse }
+  section, aside { padding:28px 5%; margin:0; min-height:0; border:0 }
+  nav { display:grid; grid-template-columns:1fr 1fr }
+  #examples, article { margin-top:28px }
+  #health { font-size:12px }
+  strong { font-size:16px }
+}

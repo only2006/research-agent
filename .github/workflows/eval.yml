@@ -1,0 +1,29 @@
+name: eval-gate
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "app/**"
+      - "corpus/**"
+      - "evalset/**"
+      - "scripts/**"
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: latest
+      - run: uv sync --frozen --python 3.12
+      - run: uv run python -m pytest -q
+      - run: uv run python -m scripts.check_snapshot --gate 0.7
+      - name: run evaluation gate
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          LLM_MODEL: deepseek-flash
+        run: uv run python -m scripts.eval_agent --mode agentic --limit 10 --gate 0.7

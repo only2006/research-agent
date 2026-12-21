@@ -1,0 +1,18 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "jieba==0.42.1",
+    "setuptools<81",
+    "rank-bm25==0.2.2",
+    "openai>=1.70",
+    "python-dotenv>=1.0",
+    "pydantic>=2.10",
+    "httpx>=0.28",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]

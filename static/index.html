@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>南岸 · 知识检索</title>
+<link rel="stylesheet" href="/static/style.css">
+<header>
+  <strong><i><img src="/static/network.svg" alt=""></i> 南岸知识库</strong>
+  <span id="health">连接中</span>
+</header>
+<main>
+  <aside>
+    <h2><img src="/static/library.svg" alt="">制度与文档 <small>10</small></h2>
+    <nav></nav>
+  </aside>
+  <section>
+    <h1>知识检索</h1>
+    <form>
+      <textarea maxlength="300" rows="3" required aria-label="问题" placeholder="输入关于项目、人员或制度的问题…"></textarea>
+      <footer>
+        <div class="modes">
+          <label><input type="radio" name="mode" value="agentic" checked>多跳检索</label>
+          <label><input type="radio" name="mode" value="single">单轮检索</label>
+        </div>
+        <button id="send" title="提交问题"><img src="/static/arrow-up.svg" alt="提交问题"></button>
+      </footer>
+    </form>
+    <div id="examples">
+      <h2>常见问题</h2>
+      <button>星云知识库牵头部门的负责人是谁，职级是什么？</button>
+      <button>运营部员工采购 5000 元设备，初审和终审分别叫什么名字？</button>
+      <button>灯塔会员牵头部门负责人的住宿上限是多少？</button>
+      <button>晋升答辩安排在哪几个月？</button>
+    </div>
+    <article hidden aria-live="polite">
+      <h2 id="state"></h2>
+      <div id="steps"></div>
+      <p id="answer"></p>
+      <p id="stats"></p>
+      <div id="sources"></div>
+    </article>
+  </section>
+</main>
+<dialog><button title="关闭"><img src="/static/x.svg" alt="关闭"></button><h2></h2><div></div></dialog>
+<script src="/static/app.js"></script>
+</html>

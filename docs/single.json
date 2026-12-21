@@ -1,0 +1,575 @@
+{
+  "model": "deepseek-flash",
+  "rows": [
+    {
+      "id": "M01",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "02-1",
+        "01-5",
+        "02-4"
+      ],
+      "type": "trace",
+      "run_id": "9dcb7bca29bf",
+      "hops": 1,
+      "tokens": 233,
+      "cost": 0.000508,
+      "ms": 800,
+      "reason": "refused"
+    },
+    {
+      "id": "M02",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "03-1",
+        "02-2",
+        "03-3"
+      ],
+      "type": "trace",
+      "run_id": "b5917f74bdae",
+      "hops": 1,
+      "tokens": 268,
+      "cost": 0.000578,
+      "ms": 732,
+      "reason": "refused"
+    },
+    {
+      "id": "M03",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "02-3",
+        "05-1",
+        "05-3"
+      ],
+      "type": "trace",
+      "run_id": "af66f8c60464",
+      "hops": 1,
+      "tokens": 225,
+      "cost": 0.000492,
+      "ms": 1045,
+      "reason": "refused"
+    },
+    {
+      "id": "M04",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "02-4",
+        "06-3",
+        "06-4"
+      ],
+      "type": "trace",
+      "run_id": "a81267b19c6d",
+      "hops": 1,
+      "tokens": 239,
+      "cost": 0.00052,
+      "ms": 461,
+      "reason": "refused"
+    },
+    {
+      "id": "M05",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "木棉招聘由人事部牵头[1]，人事部负责人是苏晴[2]，司龄 5 年[2]。",
+      "sources": [
+        "02-5",
+        "01-5",
+        "01-2"
+      ],
+      "type": "trace",
+      "run_id": "1b3eb8a5d905",
+      "hops": 1,
+      "tokens": 247,
+      "cost": 0.000662,
+      "ms": 669,
+      "reason": "single"
+    },
+    {
+      "id": "M06",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "01-1",
+        "02-2",
+        "02-4"
+      ],
+      "type": "trace",
+      "run_id": "c40f960990ae",
+      "hops": 1,
+      "tokens": 223,
+      "cost": 0.000488,
+      "ms": 554,
+      "reason": "refused"
+    },
+    {
+      "id": "M07",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "02-4",
+        "01-3",
+        "02-2"
+      ],
+      "type": "trace",
+      "run_id": "d73242529cbc",
+      "hops": 1,
+      "tokens": 222,
+      "cost": 0.000486,
+      "ms": 1070,
+      "reason": "refused"
+    },
+    {
+      "id": "M08",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "05-1",
+        "05-4",
+        "05-3"
+      ],
+      "type": "trace",
+      "run_id": "6fafa1a43ffe",
+      "hops": 1,
+      "tokens": 250,
+      "cost": 0.000542,
+      "ms": 717,
+      "reason": "refused"
+    },
+    {
+      "id": "M09",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "陈默是研发部负责人，职级P5[1]；P5、P6高铁可乘一等座[3]。因此陈默按职级出差可坐一等座[1][3]。",
+      "sources": [
+        "01-1",
+        "05-2",
+        "05-3"
+      ],
+      "type": "trace",
+      "run_id": "c1ba8ca9c70d",
+      "hops": 1,
+      "tokens": 263,
+      "cost": 0.00079,
+      "ms": 727,
+      "reason": "single"
+    },
+    {
+      "id": "M10",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "苏晴司龄5年[2]，按福利年假规则满5年及以上每年12天[1]。",
+      "sources": [
+        "03-1",
+        "01-5",
+        "03-2"
+      ],
+      "type": "trace",
+      "run_id": "e88128a07979",
+      "hops": 1,
+      "tokens": 292,
+      "cost": 0.000728,
+      "ms": 672,
+      "reason": "single"
+    },
+    {
+      "id": "M11",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "许航司龄1年[2]，按不满2年每年5天福利年假[1]。",
+      "sources": [
+        "03-1",
+        "01-3",
+        "03-2"
+      ],
+      "type": "trace",
+      "run_id": "768c1fb9af05",
+      "hops": 1,
+      "tokens": 280,
+      "cost": 0.000692,
+      "ms": 578,
+      "reason": "single"
+    },
+    {
+      "id": "M12",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "林雨为产品部负责人，职级P4[2]；P4到P6每人每年培训额度为3000元[1]。因此林雨每年培训额度为3000元[1][2]。",
+      "sources": [
+        "09-1",
+        "01-2",
+        "09-3"
+      ],
+      "type": "trace",
+      "run_id": "6d6890c04c01",
+      "hops": 1,
+      "tokens": 285,
+      "cost": 0.000846,
+      "ms": 838,
+      "reason": "single"
+    },
+    {
+      "id": "M13",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "许航是运营部负责人，职级为P3[2]；P1到P3每人每年培训额度为1500元[1]。因此，许航每年培训额度为1500元[1][2]。",
+      "sources": [
+        "09-1",
+        "01-3",
+        "09-3"
+      ],
+      "type": "trace",
+      "run_id": "244bcec319e6",
+      "hops": 1,
+      "tokens": 288,
+      "cost": 0.000864,
+      "ms": 919,
+      "reason": "single"
+    },
+    {
+      "id": "M14",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "陈默的职级为 P5[1]，对应税前月薪带宽为 25000 至 35000 元[2]。",
+      "sources": [
+        "01-1",
+        "06-3",
+        "06-2"
+      ],
+      "type": "trace",
+      "run_id": "36b343d86524",
+      "hops": 1,
+      "tokens": 283,
+      "cost": 0.000746,
+      "ms": 676,
+      "reason": "single"
+    },
+    {
+      "id": "M15",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "公司有权发 offer 的负责人是人事部负责人苏晴，职级 P4[1][2]。",
+      "sources": [
+        "01-5",
+        "08-3",
+        "01-1"
+      ],
+      "type": "trace",
+      "run_id": "edfa4e4d8fe1",
+      "hops": 1,
+      "tokens": 252,
+      "cost": 0.000642,
+      "ms": 589,
+      "reason": "single"
+    },
+    {
+      "id": "M16",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "10-1",
+        "10-2",
+        "10-3"
+      ],
+      "type": "trace",
+      "run_id": "dfeb31ba5d63",
+      "hops": 1,
+      "tokens": 312,
+      "cost": 0.000942,
+      "ms": 854,
+      "reason": "invalid_citation"
+    },
+    {
+      "id": "M17",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "04-2",
+        "10-1",
+        "04-3"
+      ],
+      "type": "trace",
+      "run_id": "172ba1e3bb95",
+      "hops": 1,
+      "tokens": 259,
+      "cost": 0.00056,
+      "ms": 1195,
+      "reason": "refused"
+    },
+    {
+      "id": "M18",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "07-2",
+        "10-2",
+        "03-3"
+      ],
+      "type": "trace",
+      "run_id": "1452d1f17c02",
+      "hops": 1,
+      "tokens": 276,
+      "cost": 0.000732,
+      "ms": 975,
+      "reason": "invalid_citation"
+    },
+    {
+      "id": "M19",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "02-2",
+        "08-2",
+        "02-5"
+      ],
+      "type": "trace",
+      "run_id": "8a4ae9e2a96a",
+      "hops": 1,
+      "tokens": 230,
+      "cost": 0.000502,
+      "ms": 912,
+      "reason": "refused"
+    },
+    {
+      "id": "M20",
+      "mode": "single",
+      "ok": false,
+      "error": false,
+      "answer": "现有资料不足，无法确认。",
+      "sources": [
+        "02-1",
+        "09-1",
+        "01-5"
+      ],
+      "type": "trace",
+      "run_id": "8eedbe418897",
+      "hops": 1,
+      "tokens": 260,
+      "cost": 0.000562,
+      "ms": 899,
+      "reason": "refused"
+    },
+    {
+      "id": "S01",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "财务部负责人是周宁[1]。",
+      "sources": [
+        "01-4",
+        "10-2",
+        "10-1"
+      ],
+      "type": "trace",
+      "run_id": "0a134c005717",
+      "hops": 1,
+      "tokens": 241,
+      "cost": 0.000536,
+      "ms": 733,
+      "reason": "single"
+    },
+    {
+      "id": "S02",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "海风看板于 2026-05-20 上线[1]。",
+      "sources": [
+        "02-2",
+        "02-4",
+        "02-1"
+      ],
+      "type": "trace",
+      "run_id": "9d62744d405f",
+      "hops": 1,
+      "tokens": 230,
+      "cost": 0.000562,
+      "ms": 862,
+      "reason": "single"
+    },
+    {
+      "id": "S03",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "带薪病假每年 6 天，不分职级[1]。连续请病假超过 2 天需补交医院证明，返岗后交人事部存档[1]。",
+      "sources": [
+        "03-2",
+        "03-1",
+        "09-2"
+      ],
+      "type": "trace",
+      "run_id": "982c1d67206f",
+      "hops": 1,
+      "tokens": 303,
+      "cost": 0.000852,
+      "ms": 1097,
+      "reason": "single"
+    },
+    {
+      "id": "S04",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "差旅报销应在返程后 7 个工作日内提交行程单、发票和出差申请[1]。",
+      "sources": [
+        "04-1",
+        "05-4",
+        "04-2"
+      ],
+      "type": "trace",
+      "run_id": "95f1736e8264",
+      "hops": 1,
+      "tokens": 284,
+      "cost": 0.000706,
+      "ms": 695,
+      "reason": "single"
+    },
+    {
+      "id": "S05",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "P2 的住宿上限为每晚 300 元[1]。",
+      "sources": [
+        "05-1",
+        "05-3",
+        "05-2"
+      ],
+      "type": "trace",
+      "run_id": "368ea2dacb76",
+      "hops": 1,
+      "tokens": 232,
+      "cost": 0.000554,
+      "ms": 649,
+      "reason": "single"
+    },
+    {
+      "id": "S06",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "P6 税前月薪带宽为 35000 至 50000 元[1]。",
+      "sources": [
+        "06-3",
+        "06-1",
+        "06-2"
+      ],
+      "type": "trace",
+      "run_id": "934851e018b2",
+      "hops": 1,
+      "tokens": 289,
+      "cost": 0.000704,
+      "ms": 724,
+      "reason": "single"
+    },
+    {
+      "id": "S07",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "生产数据授权有效期为24小时，过期自动收回[1]。",
+      "sources": [
+        "07-3",
+        "07-2",
+        "07-1"
+      ],
+      "type": "trace",
+      "run_id": "dc1955cb1a77",
+      "hops": 1,
+      "tokens": 259,
+      "cost": 0.000602,
+      "ms": 1218,
+      "reason": "single"
+    },
+    {
+      "id": "S08",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "正式面试共 3 轮[1]。",
+      "sources": [
+        "08-2",
+        "08-3",
+        "08-1"
+      ],
+      "type": "trace",
+      "run_id": "97e63035e386",
+      "hops": 1,
+      "tokens": 239,
+      "cost": 0.000538,
+      "ms": 516,
+      "reason": "single"
+    },
+    {
+      "id": "S09",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "晋升答辩安排在每年6月和12月[1]。",
+      "sources": [
+        "09-2",
+        "09-3",
+        "09-1"
+      ],
+      "type": "trace",
+      "run_id": "4b9707efc2e2",
+      "hops": 1,
+      "tokens": 255,
+      "cost": 0.000576,
+      "ms": 698,
+      "reason": "single"
+    },
+    {
+      "id": "S10",
+      "mode": "single",
+      "ok": true,
+      "error": false,
+      "answer": "单笔采购达到 20000 元，由财务部负责人复核后交总经理终审[1]。",
+      "sources": [
+        "10-2",
+        "10-1",
+        "10-3"
+      ],
+      "type": "trace",
+      "run_id": "7959bd6a0e92",
+      "hops": 1,
+      "tokens": 277,
+      "cost": 0.000692,
+      "ms": 589,
+      "reason": "single"
+    }
+  ]
+}
